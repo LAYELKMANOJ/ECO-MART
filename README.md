@@ -1,7 +1,7 @@
 # EcoCart — Sustainable E-Commerce Platform
 
 EcoCart is a full-stack, responsive sustainable e-commerce platform built with **Python Flask**, **MySQL (`ecocart_db`)**, **SQLAlchemy**, **Bootstrap 5**, **Chart.js**, and **ReportLab**.
-
+ 
 ---
  
 ## Key Features
