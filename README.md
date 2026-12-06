@@ -113,7 +113,7 @@ python app.py
 Open **http://127.0.0.1:5000** in your browser.
 
 ---
-
+  
 ## Demo Accounts
 
 - **Admin Account**: username `layelkmanoj` / password `Lemuel@123` (access `/admin`)
